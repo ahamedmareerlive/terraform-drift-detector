@@ -30,6 +30,35 @@ The Terraform Drift Detector analyzes your infrastructure state and maps it dire
 
 ---
 
+## Installation & Building from Source
+
+Since executable binaries are not tracked in the GitHub repository, you must compile the utility from the Go source code.
+
+### Prerequisites
+- **Go SDK**: Make sure Go (version 1.20 or newer) is installed on your machine. You can download it from [golang.org/dl](https://golang.org/dl/).
+
+### Build Instructions
+
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/YOUR_GITHUB_USERNAME/terraform-drift-detector.git
+   cd terraform-drift-detector
+   ```
+
+2. **Compile the binary**:
+   * **On Windows (PowerShell/CMD)**:
+     ```powershell
+     go build -o drift-detector.exe ./cmd/drift-detector
+     ```
+   * **On Linux / macOS**:
+     ```bash
+     go build -o drift-detector ./cmd/drift-detector
+     ```
+
+This creates the `drift-detector.exe` (or `drift-detector`) executable in the project root directory.
+
+---
+
 ## Usage Commands (Dummy Examples)
 
 Below are generic examples demonstrating how to use the CLI tool or boot up the dashboard.

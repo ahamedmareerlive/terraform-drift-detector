@@ -1,0 +1,19 @@
+# Binaries and executables
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+drift-detector
+
+# Local Go installation temp directory
+go_temp/
+
+# Terraform state files (may contain secrets)
+*.tfstate
+*.tfstate.backup
+.terraform/
+
+# OS generated files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,49 @@
+{
+  "resources": {
+    "aws_s3_bucket": {
+      "my-drift-detection-bucket": {
+        "id": "my-drift-detection-bucket",
+        "bucket": "my-drift-detection-bucket",
+        "arn": "arn:aws:s3:::my-drift-detection-bucket",
+        "region": "us-east-1",
+        "tags": {
+          "Environment": "Production",
+          "Owner": "DevOps",
+          "Project": "DriftDetector"
+        }
+      },
+      "manually-created-bucket-999": {
+        "id": "manually-created-bucket-999",
+        "bucket": "manually-created-bucket-999",
+        "arn": "arn:aws:s3:::manually-created-bucket-999",
+        "region": "us-east-1",
+        "tags": {
+          "Name": "manually-created-bucket-999",
+          "Owner": "Operations"
+        }
+      }
+    },
+    "aws_instance": {
+      "i-0abcd1234efgh5678": {
+        "id": "i-0abcd1234efgh5678",
+        "ami": "ami-0c55b159cbfafe1f0",
+        "instance_type": "t3.small",
+        "key_name": "deployer-key",
+        "tags": {
+          "Name": "Web-Server-Dev",
+          "Environment": "Production"
+        }
+      },
+      "i-99999999999999999": {
+        "id": "i-99999999999999999",
+        "ami": "ami-0c55b159cbfafe1f0",
+        "instance_type": "m5.large",
+        "key_name": "admin-key",
+        "tags": {
+          "Name": "manually-created-server",
+          "Environment": "Dev"
+        }
+      }
+    }
+  }
+}
